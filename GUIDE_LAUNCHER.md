@@ -6,11 +6,11 @@ Envoie **uniquement** ce lien :
 
 https://github.com/SON3VER/Neverlost/releases/download/v1.0.0/NeverlostLauncher.zip
 
-Il dézippe, double-clique sur **NEVERLOST**, clique **INSTALLER**, choisit un dossier. Le jeu se télécharge tout seul (~1,6 Go).
+Il dézippe, double-clique sur **Neverlost.exe**, clique **INSTALLER**, choisit un dossier. Le jeu se télécharge tout seul (~1,6 Go). Pas de dossier `Game` à fournir.
 
 Si Windows bloque : **Informations complémentaires** → **Exécuter quand même**.
 
-Un seul `.exe` tout seul, Windows le prend souvent pour un virus. Le zip contient un raccourci `NEVERLOST` et un dossier `runtime` : c’est normal, il n’a rien à ouvrir là-dedans.
+Le zip contient `Neverlost.exe` tout de suite (les DLL restent à côté, c’est normal). Windows peut encore afficher « éditeur inconnu ».
 
 ## Publier une mise à jour
 
