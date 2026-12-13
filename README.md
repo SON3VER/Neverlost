@@ -1,21 +1,15 @@
-# NEVERLOST — distribution
+# NEVERLOST
 
-Le lanceur est prêt. Pour faire tester, envoie ce lien :
+Lien à envoyer aux testeurs :
 
 https://github.com/SON3VER/Neverlost/releases/download/v1.0.0/NeverlostLauncher.zip
 
-Le testeur dézippe, lance `NeverlostLauncher.exe`, clique **INSTALLER**, choisit un dossier. Le jeu se télécharge tout seul (~1,6 Go).
+Ils dézippent, double-cliquent **NEVERLOST**, cliquent **INSTALLER**.
 
-Windows peut afficher « éditeur inconnu » : **Informations complémentaires** → **Exécuter quand même**.
+Pour une mise à jour du jeu, dis-le dans le chat (`mets à jour en 1.0.1`) ou lance :
 
-Le guide complet (mises à jour, commandes) est dans le projet Unreal :
+```powershell
+powershell -File "D:\Unreal Project\Neverlost_V2\Launcher\MettreAJour.ps1" -Version 1.0.1
+```
 
-`D:\Unreal Project\Neverlost_V2\docs\GUIDE_LAUNCHER.md`
-
-## Mise à jour (toi)
-
-1. Zippe le nouveau jeu (`Neverlost_V2.exe` + `Engine` + `Neverlost_V2`).
-2. `gh release create v1.0.1 Neverlost-1.0.1.zip --repo SON3VER/Neverlost`
-3. Change `version` et `packageUrl` dans `version.json`, puis `git push`.
-
-Les joueurs voient **METTRE À JOUR** au prochain lancement. Pas besoin de leur renvoyer le lanceur.
+Guide : `docs/GUIDE_LAUNCHER.md`
